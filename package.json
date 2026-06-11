@@ -1,0 +1,24 @@
+{
+  "name": "@sleeved/ga-deck-analytics",
+  "version": "0.1.0",
+  "license": "AGPL-3.0-or-later",
+  "description": "Grand Archive deck analytics: archetype classification, deck similarity, and hipster scoring",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "vitest": "^4.0.18"
+  }
+}
